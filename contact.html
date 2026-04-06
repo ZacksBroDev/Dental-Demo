@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — North Peak Dental</title>
+  <meta name="description"
+    content="Request an appointment or contact North Peak Dental in Boulder, CO. Call (303) 555-0184 or use our online form.">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .fade-in {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 60px;
+      align-items: start;
+    }
+
+    .contact-form-card {
+      background: var(--color-white);
+      border-radius: var(--radius-xl);
+      padding: 48px;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--color-border-light);
+    }
+
+    .contact-form-card h2 {
+      margin-bottom: 8px;
+    }
+
+    .contact-form-card>p {
+      margin-bottom: 32px;
+      color: var(--color-text-light);
+    }
+
+    .contact-sidebar {
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    .contact-sidebar__card {
+      background: var(--color-white);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      border: 1px solid var(--color-border-light);
+    }
+
+    .contact-sidebar__card h4 {
+      margin-bottom: 16px;
+      font-size: 1rem;
+    }
+
+    @media (max-width: 768px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .contact-form-card {
+        padding: 32px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header" role="banner">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo" aria-label="North Peak Dental Home">
+        <svg class="header__logo-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18 3L28 10V26L18 33L8 26V10L18 3Z" stroke="currentColor" stroke-width="2" fill="none" />
+          <path d="M18 10V26" stroke="currentColor" stroke-width="1.5" />
+          <path d="M12 14L18 10L24 14" stroke="currentColor" stroke-width="1.5" fill="none" />
+        </svg>
+        North Peak Dental
+      </a>
+
+      <nav class="nav" role="navigation" aria-label="Main navigation">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="services.html" class="nav__link">Services</a>
+        <a href="about.html" class="nav__link">About</a>
+        <a href="new-patients.html" class="nav__link">New Patients</a>
+        <a href="contact.html" class="nav__link active">Contact</a>
+      </nav>
+
+      <a href="contact.html" class="btn btn--primary btn--sm header__cta">Request Appointment</a>
+
+      <button class="mobile-toggle" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-menu" role="navigation" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="new-patients.html">New Patients</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html" class="btn btn--primary">Request Appointment</a>
+    </div>
+  </header>
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero__content">
+        <span class="section-label">Contact Us</span>
+        <h1 class="page-hero__title">We'd love to hear from you.</h1>
+        <p class="page-hero__text">Whether you're ready to schedule your first visit or just have a question, reach out
+          anytime. We typically respond within one business day.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid fade-in">
+
+        <!-- Contact Form -->
+        <div class="contact-form-card">
+          <h2>Request an Appointment</h2>
+          <p>Fill out the form below and we'll get back to you to confirm your visit.</p>
+
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName" class="form-label">First Name *</label>
+                <input type="text" id="firstName" name="firstName" class="form-input" placeholder="First name" required
+                  autocomplete="given-name">
+              </div>
+              <div class="form-group">
+                <label for="lastName" class="form-label">Last Name *</label>
+                <input type="text" id="lastName" name="lastName" class="form-input" placeholder="Last name" required
+                  autocomplete="family-name">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email" class="form-label">Email *</label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="you@email.com" required
+                  autocomplete="email">
+              </div>
+              <div class="form-group">
+                <label for="phone" class="form-label">Phone *</label>
+                <input type="tel" id="phone" name="phone" class="form-input" placeholder="(303) 555-0000" required
+                  autocomplete="tel">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="visitType" class="form-label">Type of Visit</label>
+              <select id="visitType" name="visitType" class="form-select">
+                <option value="" disabled selected>Select a visit type</option>
+                <option value="new-patient">New Patient Exam</option>
+                <option value="cleaning">Cleaning &amp; Checkup</option>
+                <option value="cosmetic">Cosmetic Consultation</option>
+                <option value="restorative">Restorative Treatment</option>
+                <option value="emergency">Emergency / Urgent</option>
+                <option value="other">Other / General Question</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="preferredDay" class="form-label">Preferred Day(s)</label>
+              <select id="preferredDay" name="preferredDay" class="form-select">
+                <option value="" disabled selected>Select preferred day</option>
+                <option value="monday">Monday</option>
+                <option value="tuesday">Tuesday</option>
+                <option value="wednesday">Wednesday</option>
+                <option value="thursday">Thursday</option>
+                <option value="friday">Friday</option>
+                <option value="saturday">Saturday</option>
+                <option value="flexible">I'm Flexible</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Anything else we should know?</label>
+              <textarea id="message" name="message" class="form-textarea"
+                placeholder="Special concerns, questions, insurance details, etc." rows="4"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--lg" style="width: 100%;">Send Request</button>
+            <p class="text-muted" style="font-size: 0.8125rem; margin-top: 12px; text-align: center;">We'll confirm your
+              appointment within one business day.</p>
+          </form>
+        </div>
+
+        <!-- Sidebar -->
+        <div class="contact-sidebar">
+
+          <!-- Direct Contact -->
+          <div class="contact-sidebar__card">
+            <h4>Prefer to call or email?</h4>
+            <div class="info-list">
+              <div class="info-list__item">
+                <div class="info-list__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="info-list__label">Phone</div>
+                  <p class="info-list__text"><a href="tel:3035550184">(303) 555-0184</a></p>
+                </div>
+              </div>
+              <div class="info-list__item">
+                <div class="info-list__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                    <polyline points="22,6 12,13 2,6" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="info-list__label">Email</div>
+                  <p class="info-list__text">hello@northpeakdental.com</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Office Hours -->
+          <div class="contact-sidebar__card">
+            <h4>Office Hours</h4>
+            <table class="hours-table">
+              <tr>
+                <td>Monday</td>
+                <td>8:00 AM – 5:00 PM</td>
+              </tr>
+              <tr>
+                <td>Tuesday</td>
+                <td>8:00 AM – 5:00 PM</td>
+              </tr>
+              <tr>
+                <td>Wednesday</td>
+                <td>8:00 AM – 5:00 PM</td>
+              </tr>
+              <tr>
+                <td>Thursday</td>
+                <td>8:00 AM – 5:00 PM</td>
+              </tr>
+              <tr>
+                <td>Friday</td>
+                <td>8:00 AM – 3:00 PM</td>
+              </tr>
+              <tr>
+                <td>Saturday</td>
+                <td>9:00 AM – 1:00 PM</td>
+              </tr>
+              <tr>
+                <td>Sunday</td>
+                <td>Closed</td>
+              </tr>
+            </table>
+          </div>
+
+          <!-- Location -->
+          <div class="contact-sidebar__card">
+            <h4>Our Location</h4>
+            <div class="info-list">
+              <div class="info-list__item">
+                <div class="info-list__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="info-list__label">North Peak Dental</div>
+                  <p class="info-list__text">742 Spruce Street, Suite 200<br>Boulder, CO 80302</p>
+                </div>
+              </div>
+            </div>
+            <p class="text-muted" style="font-size: 0.8125rem; margin-top: 12px;">Free parking available in the building
+              lot. Accessible entrance on the ground floor.</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MAP ========== -->
+  <section class="section section--tint" style="padding-top: 0;">
+    <div class="container">
+      <div class="map-placeholder">
+        <span>Google Maps Embed — 742 Spruce Street, Boulder, CO 80302</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EMERGENCY NOTICE ========== -->
+  <section class="section">
+    <div class="container container--narrow text-center">
+      <h2 class="section-heading">Dental emergency?</h2>
+      <p class="section-subheading centered" style="margin-bottom: 24px;">If you're experiencing severe pain, swelling,
+        or a dental injury, call us directly. We keep time in the schedule for urgent cases and will get you in as
+        quickly as possible.</p>
+      <a href="tel:3035550184" class="btn btn--primary btn--lg">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path
+            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+        </svg>
+        Call (303) 555-0184
+      </a>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <svg width="28" height="28" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 3L28 10V26L18 33L8 26V10L18 3Z" stroke="currentColor" stroke-width="2" fill="none" />
+              <path d="M18 10V26" stroke="currentColor" stroke-width="1.5" />
+              <path d="M12 14L18 10L24 14" stroke="currentColor" stroke-width="1.5" fill="none" />
+            </svg>
+            North Peak Dental
+          </div>
+          <p>General, cosmetic, and restorative dentistry for individuals and families in Boulder, Colorado.</p>
+        </div>
+        <div>
+          <h4 class="footer__heading">Pages</h4>
+          <div class="footer__links">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="about.html">About</a>
+            <a href="new-patients.html">New Patients</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Services</h4>
+          <div class="footer__links">
+            <a href="services.html#preventive">Preventive Care</a>
+            <a href="services.html#cosmetic">Cosmetic Dentistry</a>
+            <a href="services.html#restorative">Restorative Work</a>
+            <a href="services.html#emergency">Emergency Visits</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Contact</h4>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <span>742 Spruce Street, Suite 200<br>Boulder, CO 80302</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <span>(303) 555-0184</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <polyline points="12 6 12 12 16 14" />
+            </svg>
+            <span>Mon – Fri: 8am – 5pm<br>Sat: 9am – 1pm</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2026 North Peak Dental. All rights reserved.</span>
+        <span>Website by <a href="#">Zackary Brown Web Solutions</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Patients — North Peak Dental</title>
+  <meta name="description"
+    content="New to North Peak Dental? Here's everything you need to know about your first visit, insurance, and getting started as a patient in Boulder, CO.">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .fade-in {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .faq-item {
+      background: var(--color-white);
+      border: 1px solid var(--color-border-light);
+      border-radius: var(--radius-md);
+      margin-bottom: 12px;
+      overflow: hidden;
+    }
+
+    .faq-item__question {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      padding: 20px 24px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-family: var(--font-body);
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--color-text);
+      text-align: left;
+      transition: background var(--transition-fast);
+    }
+
+    .faq-item__question:hover {
+      background: var(--color-tint);
+    }
+
+    .faq-item__question svg {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      color: var(--color-text-muted);
+      transition: transform var(--transition-base);
+    }
+
+    .faq-item.open .faq-item__question svg {
+      transform: rotate(180deg);
+    }
+
+    .faq-item__answer {
+      display: none;
+      padding: 0 24px 20px;
+      font-size: 0.9375rem;
+      color: var(--color-text-light);
+      line-height: 1.7;
+    }
+
+    .faq-item.open .faq-item__answer {
+      display: block;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header" role="banner">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo" aria-label="North Peak Dental Home">
+        <svg class="header__logo-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18 3L28 10V26L18 33L8 26V10L18 3Z" stroke="currentColor" stroke-width="2" fill="none" />
+          <path d="M18 10V26" stroke="currentColor" stroke-width="1.5" />
+          <path d="M12 14L18 10L24 14" stroke="currentColor" stroke-width="1.5" fill="none" />
+        </svg>
+        North Peak Dental
+      </a>
+
+      <nav class="nav" role="navigation" aria-label="Main navigation">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="services.html" class="nav__link">Services</a>
+        <a href="about.html" class="nav__link">About</a>
+        <a href="new-patients.html" class="nav__link active">New Patients</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+      </nav>
+
+      <a href="contact.html" class="btn btn--primary btn--sm header__cta">Request Appointment</a>
+
+      <button class="mobile-toggle" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-menu" role="navigation" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="new-patients.html">New Patients</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html" class="btn btn--primary">Request Appointment</a>
+    </div>
+  </header>
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero__content">
+        <span class="section-label">New Patients</span>
+        <h1 class="page-hero__title">Your first visit should feel easy — not stressful.</h1>
+        <p class="page-hero__text">We've designed our new patient experience to be straightforward. Here's everything
+          you need to know before coming in.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== HOW IT WORKS ========== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-label">Getting Started</span>
+        <h2 class="section-heading">Three steps to your first appointment.</h2>
+        <p class="section-subheading centered">No complicated process, no long wait times. Just a simple path to getting
+          the care you need.</p>
+      </div>
+
+      <div class="steps fade-in">
+        <div class="step">
+          <div class="step__number">1</div>
+          <h3 class="step__title">Request Your Visit</h3>
+          <p class="step__text">Use our online form or call (303) 555-0184. Let us know what works for your schedule and
+            we'll confirm a time — usually within one business day.</p>
+        </div>
+        <div class="step">
+          <div class="step__number">2</div>
+          <h3 class="step__title">Complete Intake Online</h3>
+          <p class="step__text">We'll send you a secure link to fill out your health history and insurance details.
+            Takes about five minutes and means less time in the waiting room.</p>
+        </div>
+        <div class="step">
+          <div class="step__number">3</div>
+          <h3 class="step__title">Meet Your Team</h3>
+          <p class="step__text">During your first visit, we'll do a comprehensive exam, take any necessary imaging, and
+            walk you through a clear care plan — no surprises, no pressure.</p>
+        </div>
+      </div>
+
+      <div class="text-center mt-lg">
+        <a href="contact.html" class="btn btn--primary btn--lg">Request Your First Appointment</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHAT TO EXPECT ========== -->
+  <section class="section section--tint">
+    <div class="container">
+      <div class="two-col fade-in">
+        <div>
+          <span class="section-label">Your First Visit</span>
+          <h2 class="section-heading">What to expect when you come in.</h2>
+          <p>Your first appointment is about getting to know you. We'll review your dental history, discuss any
+            concerns, and do a thorough examination. Expect the visit to last about 60–75 minutes.</p>
+          <p>During the exam, Dr. Mendes will explain what she sees — on screen, in plain language — and discuss options
+            with you before recommending anything. You'll leave with a clear understanding of your dental health and a
+            plan for what comes next, if anything.</p>
+
+          <div class="checklist mt-md">
+            <div class="checklist__item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Comprehensive dental exam
+            </div>
+            <div class="checklist__item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Digital x-rays and imaging
+            </div>
+            <div class="checklist__item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Oral cancer screening
+            </div>
+            <div class="checklist__item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Gum health evaluation
+            </div>
+            <div class="checklist__item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Personalized care plan review
+            </div>
+            <div class="checklist__item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Professional cleaning (if scheduled)
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="team-photo-placeholder" style="aspect-ratio: 4/3;">
+            <span>First Visit Photo</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHAT TO BRING ========== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-label">Be Prepared</span>
+        <h2 class="section-heading">What to bring to your first visit.</h2>
+      </div>
+
+      <div class="grid grid--4 fade-in">
+        <div class="card text-center">
+          <div class="card__icon" style="margin: 0 auto 20px;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="M7 15h0M2 9.5h20" />
+            </svg>
+          </div>
+          <h4>Insurance Card</h4>
+          <p class="card__text">Bring your dental insurance card so we can verify benefits and file claims for you.</p>
+        </div>
+        <div class="card text-center">
+          <div class="card__icon" style="margin: 0 auto 20px;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+            </svg>
+          </div>
+          <h4>Photo ID</h4>
+          <p class="card__text">A valid photo ID for check-in. This helps us keep your records secure.</p>
+        </div>
+        <div class="card text-center">
+          <div class="card__icon" style="margin: 0 auto 20px;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              <polyline points="14 2 14 8 20 8" />
+              <line x1="16" y1="13" x2="8" y2="13" />
+              <line x1="16" y1="17" x2="8" y2="17" />
+              <polyline points="10 9 9 9 8 9" />
+            </svg>
+          </div>
+          <h4>Medication List</h4>
+          <p class="card__text">A list of any medications you're currently taking, including supplements.</p>
+        </div>
+        <div class="card text-center">
+          <div class="card__icon" style="margin: 0 auto 20px;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="12" y1="16" x2="12" y2="12" />
+              <line x1="12" y1="8" x2="12.01" y2="8" />
+            </svg>
+          </div>
+          <h4>Your Questions</h4>
+          <p class="card__text">Write down anything you want to ask. We're happy to answer every one of them.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== INSURANCE & PAYMENT ========== -->
+  <section class="section section--warm">
+    <div class="container">
+      <div class="two-col fade-in">
+        <div>
+          <span class="section-label">Insurance &amp; Payment</span>
+          <h2 class="section-heading">We keep the financial part straightforward.</h2>
+          <p>We're in-network with most major dental insurance plans and our team will verify your benefits and handle
+            claims on your behalf. You'll know your estimated costs before treatment begins.</p>
+
+          <h4 style="margin-top: 24px; margin-bottom: 12px;">No insurance? No problem.</h4>
+          <p>We offer transparent out-of-pocket pricing and flexible payment options. We also partner with CareCredit
+            for patients who prefer to spread payments over time with 0% interest financing.</p>
+
+          <div class="info-list mt-md">
+            <div class="info-list__item">
+              <div class="info-list__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </div>
+              <div>
+                <div class="info-list__label">Insurance Claims Filed for You</div>
+                <p class="info-list__text">We submit claims directly to your insurance and follow up on your behalf.</p>
+              </div>
+            </div>
+            <div class="info-list__item">
+              <div class="info-list__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </div>
+              <div>
+                <div class="info-list__label">Upfront Cost Estimates</div>
+                <p class="info-list__text">Before any treatment, we'll walk you through what to expect financially.</p>
+              </div>
+            </div>
+            <div class="info-list__item">
+              <div class="info-list__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </div>
+              <div>
+                <div class="info-list__label">Flexible Payment Plans</div>
+                <p class="info-list__text">CareCredit and in-house plans available for larger procedures.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h4 style="margin-bottom: 16px;">Accepted insurance plans:</h4>
+          <div class="insurance-logos">
+            <div class="insurance-logo">Delta Dental</div>
+            <div class="insurance-logo">Cigna</div>
+            <div class="insurance-logo">Aetna</div>
+            <div class="insurance-logo">MetLife</div>
+            <div class="insurance-logo">Guardian</div>
+            <div class="insurance-logo">United Healthcare</div>
+            <div class="insurance-logo">BlueCross BlueShield</div>
+            <div class="insurance-logo">Humana</div>
+          </div>
+          <p class="text-muted" style="font-size: 0.8125rem; margin-top: 16px;">Don't see your plan listed? Call us at
+            (303) 555-0184 — we work with most providers and can verify your benefits quickly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ ========== -->
+  <section class="section">
+    <div class="container container--narrow">
+      <div class="section-header text-center">
+        <span class="section-label">Common Questions</span>
+        <h2 class="section-heading">Frequently asked by new patients.</h2>
+      </div>
+
+      <div class="fade-in">
+        <div class="faq-item open">
+          <button class="faq-item__question" aria-expanded="true">
+            How long does the first appointment take?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </button>
+          <div class="faq-item__answer">
+            <p>Plan for about 60–75 minutes. This includes your exam, any necessary imaging, and time to discuss
+              findings and next steps with Dr. Mendes. If you complete your intake forms online beforehand, check-in is
+              quick.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question" aria-expanded="false">
+            Do I need a referral to become a patient?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </button>
+          <div class="faq-item__answer">
+            <p>No referral is needed. You can request an appointment directly through our website or by calling the
+              office. We're always accepting new patients.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question" aria-expanded="false">
+            What if I haven't been to the dentist in a while?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </button>
+          <div class="faq-item__answer">
+            <p>That's completely fine — and more common than you'd think. We never judge. Your first visit is about
+              understanding where things stand and creating a comfortable path forward. We'll go at your pace.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question" aria-expanded="false">
+            Do you see children?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </button>
+          <div class="faq-item__answer">
+            <p>Yes. We see patients of all ages, including children. Our team is experienced with younger patients and
+              we take the time to make visits comfortable and positive for kids.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question" aria-expanded="false">
+            Can I request a specific day or time?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </button>
+          <div class="faq-item__answer">
+            <p>Absolutely. When you submit your request, let us know your preferred days and times. We'll do our best to
+              accommodate your schedule. We also offer Saturday morning appointments for added flexibility.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question" aria-expanded="false">
+            What forms of payment do you accept?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </button>
+          <div class="faq-item__answer">
+            <p>We accept all major credit cards, HSA/FSA cards, cash, and checks. We also offer CareCredit financing for
+              patients who prefer to break larger treatments into monthly payments.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA ========== -->
+  <section class="section section--tint">
+    <div class="container">
+      <div class="cta-banner">
+        <h2>Ready to get started?</h2>
+        <p>Request your first appointment and we'll take care of the details. It's easier than you think.</p>
+        <div class="btn-group" style="justify-content: center;">
+          <a href="contact.html" class="btn btn--white btn--lg">Request an Appointment</a>
+          <a href="tel:3035550184" class="btn btn--ghost btn--lg" style="color: rgba(255,255,255,0.9);">(303)
+            555-0184</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <svg width="28" height="28" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 3L28 10V26L18 33L8 26V10L18 3Z" stroke="currentColor" stroke-width="2" fill="none" />
+              <path d="M18 10V26" stroke="currentColor" stroke-width="1.5" />
+              <path d="M12 14L18 10L24 14" stroke="currentColor" stroke-width="1.5" fill="none" />
+            </svg>
+            North Peak Dental
+          </div>
+          <p>General, cosmetic, and restorative dentistry for individuals and families in Boulder, Colorado.</p>
+        </div>
+        <div>
+          <h4 class="footer__heading">Pages</h4>
+          <div class="footer__links">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="about.html">About</a>
+            <a href="new-patients.html">New Patients</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Services</h4>
+          <div class="footer__links">
+            <a href="services.html#preventive">Preventive Care</a>
+            <a href="services.html#cosmetic">Cosmetic Dentistry</a>
+            <a href="services.html#restorative">Restorative Work</a>
+            <a href="services.html#emergency">Emergency Visits</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Contact</h4>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <span>742 Spruce Street, Suite 200<br>Boulder, CO 80302</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <span>(303) 555-0184</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <polyline points="12 6 12 12 16 14" />
+            </svg>
+            <span>Mon – Fri: 8am – 5pm<br>Sat: 9am – 1pm</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2026 North Peak Dental. All rights reserved.</span>
+        <span>Website by <a href="#">Zackary Brown Web Solutions</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // FAQ accordion
+    document.querySelectorAll('.faq-item__question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        const wasOpen = item.classList.contains('open');
+
+        // Close all
+        document.querySelectorAll('.faq-item').forEach(faq => {
+          faq.classList.remove('open');
+          faq.querySelector('.faq-item__question').setAttribute('aria-expanded', 'false');
+        });
+
+        // Toggle clicked
+        if (!wasOpen) {
+          item.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>

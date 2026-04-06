@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services — North Peak Dental</title>
+  <meta name="description"
+    content="Explore dental services at North Peak Dental: preventive care, cosmetic dentistry, restorative work, and emergency appointments in Boulder, CO.">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .fade-in {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .service-detail {
+      padding: 80px 0;
+      border-bottom: 1px solid var(--color-border-light);
+    }
+
+    .service-detail:last-child {
+      border-bottom: none;
+    }
+
+    .service-detail__grid {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .service-detail__image {
+      aspect-ratio: 4/3;
+      background: linear-gradient(135deg, var(--color-tint) 0%, var(--color-tint-warm) 100%);
+      border-radius: var(--radius-lg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-text-muted);
+      font-size: 0.875rem;
+    }
+
+    .service-detail__content h3 {
+      margin-bottom: 16px;
+    }
+
+    .service-detail__content p {
+      margin-bottom: 16px;
+    }
+
+    .service-detail__includes {
+      margin-top: 24px;
+    }
+
+    .service-detail__includes h4 {
+      font-size: 0.9375rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+      color: var(--color-text);
+    }
+
+    @media (max-width: 768px) {
+      .service-detail__grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header" role="banner">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo" aria-label="North Peak Dental Home">
+        <svg class="header__logo-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18 3L28 10V26L18 33L8 26V10L18 3Z" stroke="currentColor" stroke-width="2" fill="none" />
+          <path d="M18 10V26" stroke="currentColor" stroke-width="1.5" />
+          <path d="M12 14L18 10L24 14" stroke="currentColor" stroke-width="1.5" fill="none" />
+        </svg>
+        North Peak Dental
+      </a>
+
+      <nav class="nav" role="navigation" aria-label="Main navigation">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="services.html" class="nav__link active">Services</a>
+        <a href="about.html" class="nav__link">About</a>
+        <a href="new-patients.html" class="nav__link">New Patients</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+      </nav>
+
+      <a href="contact.html" class="btn btn--primary btn--sm header__cta">Request Appointment</a>
+
+      <button class="mobile-toggle" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-menu" role="navigation" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="new-patients.html">New Patients</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html" class="btn btn--primary">Request Appointment</a>
+    </div>
+  </header>
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero__content">
+        <span class="section-label">Our Services</span>
+        <h1 class="page-hero__title">Everything your smile needs, in one place.</h1>
+        <p class="page-hero__text">From routine checkups to cosmetic work and urgent care, our team handles it all with
+          a focus on comfort, clarity, and quality results.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICE OVERVIEW CARDS ========== -->
+  <section class="section">
+    <div class="container">
+      <div class="grid grid--4 fade-in">
+        <div class="card text-center">
+          <div class="card__icon" style="margin: 0 auto 20px;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+          </div>
+          <h3 class="card__title">Preventive Care</h3>
+          <p class="card__text">Cleanings, exams, x-rays, and early detection.</p>
+        </div>
+        <div class="card text-center">
+          <div class="card__icon" style="margin: 0 auto 20px;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+              <line x1="9" y1="9" x2="9.01" y2="9" />
+              <line x1="15" y1="9" x2="15.01" y2="9" />
+            </svg>
+          </div>
+          <h3 class="card__title">Cosmetic Dentistry</h3>
+          <p class="card__text">Whitening, veneers, bonding, and smile design.</p>
+        </div>
+        <div class="card text-center">
+          <div class="card__icon" style="margin: 0 auto 20px;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path
+                d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+            </svg>
+          </div>
+          <h3 class="card__title">Restorative</h3>
+          <p class="card__text">Crowns, bridges, fillings, and implant restorations.</p>
+        </div>
+        <div class="card text-center">
+          <div class="card__icon" style="margin: 0 auto 20px;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <line x1="12" y1="8" x2="12" y2="12" />
+              <line x1="12" y1="16" x2="12.01" y2="16" />
+            </svg>
+          </div>
+          <h3 class="card__title">Emergency Visits</h3>
+          <p class="card__text">Same-day and next-day urgent appointments.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ========== SERVICE DETAIL: PREVENTIVE ========== -->
+  <div class="service-detail" id="preventive">
+    <div class="container">
+      <div class="service-detail__grid fade-in">
+        <div class="service-detail__image">
+          <span>Preventive Care Photo</span>
+        </div>
+        <div class="service-detail__content">
+          <span class="section-label">Preventive Care</span>
+          <h3>The foundation of a healthy smile, done simply.</h3>
+          <p>Regular checkups and cleanings catch small issues before they turn into bigger (and more expensive) ones.
+            Our preventive approach is thorough but relaxed — you'll know exactly what's happening and why.</p>
+          <p>We use digital imaging and intraoral cameras so you can see what we see, and we'll always give you a clear
+            picture of your oral health without the jargon.</p>
+
+          <div class="service-detail__includes">
+            <h4>What's included:</h4>
+            <div class="checklist">
+              <div class="checklist__item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Comprehensive dental exams
+              </div>
+              <div class="checklist__item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Professional cleanings &amp; scaling
+              </div>
+              <div class="checklist__item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Digital x-rays &amp; imaging
+              </div>
+              <div class="checklist__item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Oral cancer screenings
+              </div>
+              <div class="checklist__item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Fluoride treatments &amp; sealants
+              </div>
+              <div class="checklist__item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Periodontal (gum) evaluations
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== SERVICE DETAIL: COSMETIC ========== -->
+  <div class="service-detail" id="cosmetic">
+    <div class="container">
+      <div class="service-detail__grid fade-in">
+        <div class="service-detail__image">
+          <span>Cosmetic Dentistry Photo</span>
+        </div>
+        <div class="service-detail__content">
+          <span class="section-label">Cosmetic Dentistry</span>
+          <h3>Subtle improvements that make a real difference.</h3>
+          <p>Cosmetic work at North Peak is about looking like the best version of yourself — not someone else. Whether
+            it's brightening your smile or repairing a chipped tooth, we prioritize natural-looking results that blend
+            in seamlessly.</p>
+          <p>Dr. Mendes will walk you through options, timing, and cost before you make any decisions. There's never
+            pressure to move forward with something you're not sure about.</p>
+
+          <div class="service-detail__includes">
+            <h4>Options include:</h4>
+            <div class="checklist">
+              <div class="checklist__item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Professional teeth whitening
+              </div>
+              <div class="checklist__item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Porcelain veneers
+              </div>
+              <div class="checklist__item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Dental bonding &amp; contouring
+              </div>
+              <div class="checklist__item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Smile makeover planning
+              </div>
+              <div class="checklist__item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Gum reshaping
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== SERVICE DETAIL: RESTORATIVE ========== -->
+  <div class="service-detail" id="restorative">
+    <div class="container">
+      <div class="service-detail__grid fade-in">
+        <div class="service-detail__image">
+          <span>Restorative Dentistry Photo</span>
+        </div>
+        <div class="service-detail__content">
+          <span class="section-label">Restorative Dentistry</span>
+          <h3>Repairing what's damaged, naturally and durably.</h3>
+          <p>When teeth need more than a cleaning — a filling, a crown, a bridge — we use quality materials and careful
+            technique to restore both function and appearance. Most procedures can be completed quickly and comfortably.
+          </p>
+          <p>We know restorative work can feel stressful. We'll explain what's needed, why, and what it costs before we
+            begin. You'll never be surprised by a treatment plan.</p>
+
+          <div class="service-detail__includes">
+            <h4>Services include:</h4>
+            <div class="checklist">
+              <div class="checklist__item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Tooth-colored fillings
+              </div>
+              <div class="checklist__item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Dental crowns &amp; bridges
+              </div>
+              <div class="checklist__item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Implant restorations
+              </div>
+              <div class="checklist__item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Root canal therapy
+              </div>
+              <div class="checklist__item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Full and partial dentures
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== SERVICE DETAIL: EMERGENCY ========== -->
+  <div class="service-detail" id="emergency">
+    <div class="container">
+      <div class="service-detail__grid fade-in">
+        <div class="service-detail__image">
+          <span>Emergency Care Photo</span>
+        </div>
+        <div class="service-detail__content">
+          <span class="section-label">Emergency Appointments</span>
+          <h3>When something can't wait, neither should you.</h3>
+          <p>A cracked tooth, sudden pain, or a dental injury doesn't follow a schedule. We hold time each day for
+            urgent appointments so existing and new patients can get care quickly.</p>
+          <p>If you're dealing with a dental emergency, call us directly. We'll get you in as soon as possible and help
+            you understand your options right away.</p>
+
+          <div class="service-detail__includes">
+            <h4>Common emergencies we treat:</h4>
+            <div class="checklist">
+              <div class="checklist__item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Severe toothaches
+              </div>
+              <div class="checklist__item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Chipped, cracked, or broken teeth
+              </div>
+              <div class="checklist__item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Knocked-out teeth
+              </div>
+              <div class="checklist__item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Lost fillings or crowns
+              </div>
+              <div class="checklist__item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+                Swelling or infection
+              </div>
+            </div>
+          </div>
+
+          <a href="contact.html" class="btn btn--primary mt-md">Contact Us Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== INSURANCE SECTION ========== -->
+  <section class="section section--tint">
+    <div class="container">
+      <div class="two-col">
+        <div>
+          <span class="section-label">Insurance &amp; Payment</span>
+          <h2 class="section-heading">We make the financial part simple.</h2>
+          <p>We're in-network with most major dental insurance plans and will handle the claims process for you. No
+            insurance? We offer transparent pricing and flexible payment plans so cost is never a barrier to good care.
+          </p>
+          <a href="new-patients.html" class="btn btn--secondary mt-md">View Payment Options</a>
+        </div>
+        <div>
+          <h4 style="margin-bottom: 16px;">Accepted insurance includes:</h4>
+          <div class="insurance-logos">
+            <div class="insurance-logo">Delta Dental</div>
+            <div class="insurance-logo">Cigna</div>
+            <div class="insurance-logo">Aetna</div>
+            <div class="insurance-logo">MetLife</div>
+            <div class="insurance-logo">Guardian</div>
+            <div class="insurance-logo">United Healthcare</div>
+            <div class="insurance-logo">BlueCross</div>
+            <div class="insurance-logo">Humana</div>
+          </div>
+          <p class="text-muted" style="font-size: 0.8125rem; margin-top: 16px;">Don't see your plan? Give us a call — we
+            work with most providers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA ========== -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner">
+        <h2>Have questions about a treatment?</h2>
+        <p>We're happy to walk you through your options. Reach out anytime — no commitment needed.</p>
+        <div class="btn-group" style="justify-content: center;">
+          <a href="contact.html" class="btn btn--white btn--lg">Request a Consultation</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <svg width="28" height="28" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 3L28 10V26L18 33L8 26V10L18 3Z" stroke="currentColor" stroke-width="2" fill="none" />
+              <path d="M18 10V26" stroke="currentColor" stroke-width="1.5" />
+              <path d="M12 14L18 10L24 14" stroke="currentColor" stroke-width="1.5" fill="none" />
+            </svg>
+            North Peak Dental
+          </div>
+          <p>General, cosmetic, and restorative dentistry for individuals and families in Boulder, Colorado.</p>
+        </div>
+        <div>
+          <h4 class="footer__heading">Pages</h4>
+          <div class="footer__links">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="about.html">About</a>
+            <a href="new-patients.html">New Patients</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Services</h4>
+          <div class="footer__links">
+            <a href="services.html#preventive">Preventive Care</a>
+            <a href="services.html#cosmetic">Cosmetic Dentistry</a>
+            <a href="services.html#restorative">Restorative Work</a>
+            <a href="services.html#emergency">Emergency Visits</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Contact</h4>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <span>742 Spruce Street, Suite 200<br>Boulder, CO 80302</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <span>(303) 555-0184</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <polyline points="12 6 12 12 16 14" />
+            </svg>
+            <span>Mon – Fri: 8am – 5pm<br>Sat: 9am – 1pm</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2026 North Peak Dental. All rights reserved.</span>
+        <span>Website by <a href="#">Zackary Brown Web Solutions</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

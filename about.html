@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — North Peak Dental</title>
+  <meta name="description"
+    content="Learn about North Peak Dental, Dr. Carla Mendes, and the team behind Boulder's modern, patient-first dental practice.">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .fade-in {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .value-card {
+      background: var(--color-white);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      border: 1px solid var(--color-border-light);
+      text-align: center;
+    }
+
+    .value-card__icon {
+      width: 52px;
+      height: 52px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--color-tint);
+      border-radius: 50%;
+      margin: 0 auto 16px;
+      color: var(--color-primary);
+    }
+
+    .value-card__icon svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    .value-card h4 {
+      margin-bottom: 8px;
+    }
+
+    .value-card p {
+      font-size: 0.875rem;
+      color: var(--color-text-light);
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+    }
+
+    .team-member {
+      text-align: center;
+    }
+
+    .team-member__photo {
+      aspect-ratio: 1;
+      background: linear-gradient(135deg, var(--color-tint) 0%, var(--color-tint-warm) 100%);
+      border-radius: var(--radius-lg);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-text-muted);
+      font-size: 0.8125rem;
+    }
+
+    .team-member__name {
+      font-family: var(--font-heading);
+      font-size: 1.125rem;
+      margin-bottom: 4px;
+    }
+
+    .team-member__role {
+      font-size: 0.875rem;
+      color: var(--color-text-muted);
+    }
+
+    @media (max-width: 768px) {
+
+      .values-grid,
+      .team-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header" role="banner">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo" aria-label="North Peak Dental Home">
+        <svg class="header__logo-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18 3L28 10V26L18 33L8 26V10L18 3Z" stroke="currentColor" stroke-width="2" fill="none" />
+          <path d="M18 10V26" stroke="currentColor" stroke-width="1.5" />
+          <path d="M12 14L18 10L24 14" stroke="currentColor" stroke-width="1.5" fill="none" />
+        </svg>
+        North Peak Dental
+      </a>
+
+      <nav class="nav" role="navigation" aria-label="Main navigation">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="services.html" class="nav__link">Services</a>
+        <a href="about.html" class="nav__link active">About</a>
+        <a href="new-patients.html" class="nav__link">New Patients</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+      </nav>
+
+      <a href="contact.html" class="btn btn--primary btn--sm header__cta">Request Appointment</a>
+
+      <button class="mobile-toggle" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-menu" role="navigation" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="new-patients.html">New Patients</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html" class="btn btn--primary">Request Appointment</a>
+    </div>
+  </header>
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero__content">
+        <span class="section-label">About Us</span>
+        <h1 class="page-hero__title">A practice built around how care should feel.</h1>
+        <p class="page-hero__text">North Peak Dental was founded on a simple idea: dental visits don't have to be
+          stressful. We keep things clear, comfortable, and well-organized — every time.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT INTRO ========== -->
+  <section class="section">
+    <div class="container">
+      <div class="about-grid fade-in">
+        <div>
+          <div class="team-photo-placeholder">
+            <span>Dr. Carla Mendes — Portrait</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <span class="section-label">Our Story</span>
+          <h2 class="section-heading">Founded by a dentist who wanted to do things differently.</h2>
+          <p>Dr. Carla Mendes started North Peak Dental after spending years in larger practices where the focus had
+            drifted away from patient relationships. She wanted a place where she could take the time to explain things
+            clearly, treat people like adults, and build something that felt more personal than clinical.</p>
+          <p>That was 2014. Since then, the practice has grown through referrals and a simple reputation: they're
+            organized, they're honest, and they do good work.</p>
+
+          <h3>What drives us</h3>
+          <p>We believe dental care works best when patients actually understand what's happening and feel respected
+            throughout the process. That means no rushing, no unnecessary procedures, and no confusing paperwork. Just
+            clear communication, quality treatment, and a team that genuinely cares about the experience.</p>
+
+          <h3>The environment</h3>
+          <p>Our office was designed to feel calm and modern — not like a typical dental clinic. Natural light, clean
+            spaces, and a welcoming front desk set the tone before you ever sit down in the chair. We invested in the
+            details because we think they matter.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== VALUES ========== -->
+  <section class="section section--tint">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-label">Our Values</span>
+        <h2 class="section-heading">The principles behind every visit.</h2>
+      </div>
+
+      <div class="values-grid fade-in">
+        <div class="value-card">
+          <div class="value-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+              <circle cx="12" cy="7" r="4" />
+            </svg>
+          </div>
+          <h4>Patient-First Care</h4>
+          <p>Every decision starts with what's best for you — not what's fastest or most profitable. We treat you the
+            way we'd want to be treated.</p>
+        </div>
+
+        <div class="value-card">
+          <div class="value-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+              <circle cx="12" cy="12" r="3" />
+            </svg>
+          </div>
+          <h4>Full Transparency</h4>
+          <p>We explain what we see, what we recommend, and what it costs — before anything happens. You'll always know
+            the plan.</p>
+        </div>
+
+        <div class="value-card">
+          <div class="value-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <polyline points="12 6 12 12 16 14" />
+            </svg>
+          </div>
+          <h4>Respect for Your Time</h4>
+          <p>We run on schedule, keep appointments efficient, and handle paperwork digitally so you spend less time
+            waiting and more time living.</p>
+        </div>
+
+        <div class="value-card">
+          <div class="value-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+              <polyline points="22 4 12 14.01 9 11.01" />
+            </svg>
+          </div>
+          <h4>Quality Materials</h4>
+          <p>We choose materials and techniques that are built to last. No shortcuts — because doing it right the first
+            time saves everyone time and money.</p>
+        </div>
+
+        <div class="value-card">
+          <div class="value-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+          </div>
+          <h4>Calm Environment</h4>
+          <p>From the waiting area to the treatment rooms, our space is designed to lower stress — not raise it. Clean,
+            quiet, and comfortable.</p>
+        </div>
+
+        <div class="value-card">
+          <div class="value-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>
+          </div>
+          <h4>Community Focus</h4>
+          <p>We're a local practice — not part of a chain. We care about this community because we're part of it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TEAM ========== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-label">Our Team</span>
+        <h2 class="section-heading">The people behind North Peak.</h2>
+        <p class="section-subheading centered">A small, dedicated team that works together every day. We know our
+          patients by name and we take pride in making every visit smooth.</p>
+      </div>
+
+      <div class="team-grid fade-in">
+        <div class="team-member">
+          <div class="team-member__photo">Dr. Carla Mendes</div>
+          <div class="team-member__name">Dr. Carla Mendes</div>
+          <div class="team-member__role">Founder &amp; Lead Dentist</div>
+        </div>
+        <div class="team-member">
+          <div class="team-member__photo">Emily Tran</div>
+          <div class="team-member__name">Emily Tran</div>
+          <div class="team-member__role">Dental Hygienist</div>
+        </div>
+        <div class="team-member">
+          <div class="team-member__photo">Marcus Cole</div>
+          <div class="team-member__name">Marcus Cole</div>
+          <div class="team-member__role">Office Manager</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== OFFICE PHOTOS ========== -->
+  <section class="section section--warm">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-label">Our Space</span>
+        <h2 class="section-heading">Designed for comfort, built for care.</h2>
+      </div>
+      <div class="grid grid--3 fade-in">
+        <div class="team-photo-placeholder" style="aspect-ratio: 4/3;">
+          <span>Waiting Area</span>
+        </div>
+        <div class="team-photo-placeholder" style="aspect-ratio: 4/3;">
+          <span>Treatment Room</span>
+        </div>
+        <div class="team-photo-placeholder" style="aspect-ratio: 4/3;">
+          <span>Front Desk</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA ========== -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner">
+        <h2>Come see the difference for yourself.</h2>
+        <p>We'd love to welcome you to the practice. Request your first visit and let us take care of the rest.</p>
+        <div class="btn-group" style="justify-content: center;">
+          <a href="contact.html" class="btn btn--white btn--lg">Request an Appointment</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <svg width="28" height="28" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 3L28 10V26L18 33L8 26V10L18 3Z" stroke="currentColor" stroke-width="2" fill="none" />
+              <path d="M18 10V26" stroke="currentColor" stroke-width="1.5" />
+              <path d="M12 14L18 10L24 14" stroke="currentColor" stroke-width="1.5" fill="none" />
+            </svg>
+            North Peak Dental
+          </div>
+          <p>General, cosmetic, and restorative dentistry for individuals and families in Boulder, Colorado.</p>
+        </div>
+        <div>
+          <h4 class="footer__heading">Pages</h4>
+          <div class="footer__links">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="about.html">About</a>
+            <a href="new-patients.html">New Patients</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Services</h4>
+          <div class="footer__links">
+            <a href="services.html#preventive">Preventive Care</a>
+            <a href="services.html#cosmetic">Cosmetic Dentistry</a>
+            <a href="services.html#restorative">Restorative Work</a>
+            <a href="services.html#emergency">Emergency Visits</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Contact</h4>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <span>742 Spruce Street, Suite 200<br>Boulder, CO 80302</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <span>(303) 555-0184</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <polyline points="12 6 12 12 16 14" />
+            </svg>
+            <span>Mon – Fri: 8am – 5pm<br>Sat: 9am – 1pm</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2026 North Peak Dental. All rights reserved.</span>
+        <span>Website by <a href="#">Zackary Brown Web Solutions</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
