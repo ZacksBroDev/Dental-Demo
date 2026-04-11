@@ -1,5 +1,5 @@
 /* ============================================
-   NORTH PEAK DENTAL — Main JavaScript
+   NORTH PEAK DENTAL | Main JavaScript
    ============================================ */
 
 document.addEventListener("DOMContentLoaded", () => {
